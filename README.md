@@ -1,7 +1,5 @@
 # 🎵 Aura Music
 
-[![CI](https://github.com/vitorkeller/auramusic/actions/workflows/ci.yml/badge.svg)](https://github.com/vitorkeller/auramusic/actions/workflows/ci.yml)
-
 Player de música web inspirado no Spotify, com API própria em FastAPI e interface em Next.js. Nasceu como trabalho da faculdade de Engenharia de Software e foi refatorado para ter arquitetura em camadas, migrações de banco, Docker e integração contínua.
 
 <img alt="Tela inicial do Aura Music" src="https://imgur.com/oGHDbKi.png" />
