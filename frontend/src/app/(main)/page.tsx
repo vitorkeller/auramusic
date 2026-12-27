@@ -13,10 +13,14 @@ export default function HomePage() {
   // O resto do catálogo fica em /tracks
   const { data } = useApi<TrackPage>(endpoints.tracks({ limit: 3 }));
   const { data: recent } = useApi<TrackPage>(
-    endpoints.tracks({ limit: 8, sort: "recent" }),
+    endpoints.tracks({ limit: 16, sort: "recent" }),
   );
   const topCharts = data?.items ?? [];
   const newReleases = recent?.items ?? [];
+  const releaseRows = [
+    newReleases.slice(0, 8),
+    newReleases.slice(8, 16),
+  ].filter((row) => row.length > 0);
 
   return (
     <>
@@ -99,9 +103,20 @@ export default function HomePage() {
               Adicione mais músicas no banco de dados para ver aqui.
             </p>
           ) : (
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-3 md:gap-6">
-              {newReleases.map((track) => (
-                <ReleaseCard key={track.id} track={track} queue={newReleases} />
+            <div className="flex flex-col gap-3 md:gap-6">
+              {releaseRows.map((row) => (
+                <div
+                  key={row[0].id}
+                  className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-3 md:gap-6"
+                >
+                  {row.map((track) => (
+                    <ReleaseCard
+                      key={track.id}
+                      track={track}
+                      queue={newReleases}
+                    />
+                  ))}
+                </div>
               ))}
             </div>
           )}
