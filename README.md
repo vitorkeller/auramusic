@@ -2,7 +2,7 @@
 
 Player de música web inspirado no Spotify, com API própria em FastAPI e interface em Next.js. Nasceu como trabalho da faculdade de Engenharia de Software e foi refatorado para ter arquitetura em camadas, migrações de banco, Docker e integração contínua.
 
-<img alt="Tela inicial do Aura Music" src="https://imgur.com/oGHDbKi.png" />
+<img alt="Tela inicial do Aura Music" src="https://imgur.com/4AbRuao.png" />
 
 Protótipos no Figma: [Web](https://www.figma.com/proto/0dhsr7aXEIwemElDrDjzRn/Aura-Music?node-id=7-7&t=Awq4McOkmmOavw87-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=7%3A7&show-proto-sidebar=1) · [Mobile](https://www.figma.com/proto/0dhsr7aXEIwemElDrDjzRn/Aura-Music?node-id=34153-340&p=f&t=502gF1sHhZuRN09t-0&scaling=scale-down&content-scaling=fixed&page-id=34153%3A337&starting-point-node-id=34153%3A340)
 
